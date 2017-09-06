@@ -2,7 +2,7 @@
 
 [README]: https://github.com/niess/danton/blob/master/README.md
 
-# Ressources
+# Resources
 
 * [GRAND White Paper Workshop (May 2017)](https://indico.in2p3.fr/event/14413/contributions/18255/attachments/15160/18622/GRAND-neutrino-simulation.pdf)
-* [Status of DANTON v0.1.1](pdf/danton_v0.1.1.pdf)
+* [Status of DANTON v0.1.1](https://docs.google.com/viewer?url=https://github.com/niess/danton/wiki/pdf/danton-v0.1.1.pdf)
